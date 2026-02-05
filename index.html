@@ -12,10 +12,13 @@
     <nav class="navbar">
       <h1 class="logo">NovaNote</h1>
       <ul class="nav-links">
-        <li><a href="#features">Features</a></li>
-        <li><a href="#benefits">Benefits</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#testimonials">Testimonials</a></li>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>          
       </ul>
       <button class="cta">Get Started</button>
     </nav>
@@ -58,6 +61,30 @@
       </ul>
     </section>
 
+    <!-- GALLERY -->
+<section id="gallery">
+    <h2>Product Gallery</h2>
+    <p style="text-align:center; max-width:600px; margin:0 auto 24px;">
+      Explore NovaNote across UI, API, and mobile views.
+    </p>
+  
+    <div class="gallery-filters">
+      <button class="gallery-filter-btn active" data-filter="all" type="button">All</button>
+      <button class="gallery-filter-btn" data-filter="ui" type="button">UI</button>
+      <button class="gallery-filter-btn" data-filter="api" type="button">API</button>
+      <button class="gallery-filter-btn" data-filter="mobile" type="button">Mobile</button>
+    </div>
+  
+    <div class="gallery-grid" id="gallery-grid">
+      <button class="gallery-item" data-category="ui" data-index="0" aria-label="UI view 1"></button>
+      <button class="gallery-item" data-category="api" data-index="1" aria-label="API view 1"></button>
+      <button class="gallery-item" data-category="mobile" data-index="2" aria-label="Mobile view 1"></button>
+      <button class="gallery-item" data-category="ui" data-index="3" aria-label="UI view 2"></button>
+      <button class="gallery-item" data-category="api" data-index="4" aria-label="API view 2"></button>
+      <button class="gallery-item" data-category="mobile" data-index="5" aria-label="Mobile view 2"></button>
+    </div>
+  </section>
+  
     <!-- PRICING -->
     <section id="pricing">
       <h2>Pricing</h2>
