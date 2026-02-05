@@ -4,7 +4,10 @@
     padding: 0;
     box-sizing: border-box;
   }
-  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* prevents the sticky navbar covering section titles */
+  }  
   body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
