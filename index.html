@@ -14,10 +14,10 @@
       <ul class="nav-links">
         <li><a href="#features">Features</a></li>
         <li><a href="#benefits">Benefits</a></li>
-        <li><a href="#pricing">Pricing</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
-      </ul>
-      <button class="cta">Get Started</button>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>      
+      <button class="cta" id="open-cta-header" type="button">Get Started</button>
     </nav>
   </header>
 
@@ -26,7 +26,7 @@
     <section class="hero">
       <h2>Your notes. Supercharged.</h2>
       <p>NovaNote helps you capture ideas, organize thoughts, and collaborate easily.</p>
-      <button class="cta">Get Started</button>
+      <button class="cta" id="open-cta-hero" type="button">Get Started</button>
     </section>
 
     <!-- FEATURES -->
@@ -100,7 +100,36 @@
       <a href="#">LinkedIn</a>
     </div>
     <p>© 2026 NovaNote</p>
-  </footer>  
+  </footer> 
+  
+  <!-- CTA Modal -->
+  <div class="modal" id="cta-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="cta-title">
+      <button class="modal-close" type="button" data-close="true" aria-label="Close modal">✕</button>
+
+      <h2 id="cta-title">Get started with NovaNote</h2>
+      <p class="modal-text">Leave your info and we’ll email you setup instructions.</p>
+
+      <form id="cta-form">
+        <label>
+          Name
+          <input name="name" id="name" type="text" placeholder="Your name" required />
+        </label>
+
+        <label>
+          Email
+          <input name="email" id="email" type="email" placeholder="you@example.com" required />
+        </label>
+
+        <p class="form-error" id="form-error"></p>
+
+        <button class="cta" type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+ 
   <script src="app.js"></script>
 </body>
 </html>

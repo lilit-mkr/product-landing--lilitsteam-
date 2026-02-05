@@ -4,7 +4,10 @@
     padding: 0;
     box-sizing: border-box;
   }
-  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* prevents the sticky navbar covering section titles */
+  }  
   body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
@@ -43,6 +46,12 @@
   
   .nav-links a:hover {
     color: #ffffff;
+  }
+  
+  .nav-links a.active {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
   
   /* Buttons */
@@ -124,7 +133,7 @@
     font-size: 18px;
   }
   
-  /* Footer */
+/* Footer */
 footer {
     padding: 20px;
     text-align: center;
@@ -147,7 +156,92 @@ footer {
   .footer-links a:hover {
     color: white;
     text-decoration: underline;
-  }  
+  }
+  
+  /* Modal */
+  .modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+  }
+  
+  .modal.open {
+    display: flex;
+  }
+  
+  .modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  
+  .modal-dialog {
+    position: relative;
+    background: #111827;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(148, 163, 184, 0.5);
+    width: min(400px, 90vw);
+    z-index: 1;
+  }
+  
+  .modal-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: #1e293b;
+    color: #e5e7eb;
+    border-radius: 999px;
+    padding: 4px 8px;
+    cursor: pointer;
+  }
+  
+  .modal-text {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+  }
+  
+  #cta-form label {
+    display: block;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+  }
+  
+  #cta-form input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.7);
+    background: #020617;
+    color: #f8fafc;
+  }
+  
+  .form-error {
+    min-height: 20px;
+    margin: 4px 0 10px;
+    color: #fca5a5;
+  }
+  
+  /* Responsive (mobile-friendly) */
+  @media (max-width: 800px) {
+    .nav-links {
+      display: none;
+    }
+  
+    .hero h2 {
+      font-size: 30px;
+    }
+  
+    .cards {
+      grid-template-columns: 1fr;
+    }
+  }
+  
   
   /* Responsive (mobile-friendly) */
   @media (max-width: 800px) {
