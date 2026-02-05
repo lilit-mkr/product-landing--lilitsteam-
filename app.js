@@ -75,4 +75,33 @@ document.querySelectorAll(".cta").forEach((btn) => {
       goPrev();
     }
   });
+// === GALLERY FILTERS ===
+const filterButtons = Array.from(document.querySelectorAll(".gallery-filter-btn"));
+
+function applyFilter(filter) {
+  thumbs.forEach((thumb) => {
+    const category = thumb.dataset.category;
+    const shouldShow = filter === "all" || category === filter;
+    thumb.hidden = !shouldShow;
+  });
+}
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    // update active button
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+
+    // apply filter
+    applyFilter(btn.dataset.filter);
+
+    // if lightbox is open, close it safely
+    if (lightbox.classList.contains("open")) {
+      closeLightbox();
+    }
+  });
+});
+
+// init default filter
+applyFilter("all");
   
