@@ -48,6 +48,12 @@
     color: #ffffff;
   }
   
+  .nav-links a.active {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  
   /* Buttons */
   .cta {
     background: #7c3aed;
